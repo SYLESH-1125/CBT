@@ -1,115 +1,106 @@
-🖥️ CBT — Computer Based Test Web App
+# CBT — Computer Based Test Platform
 
-Computer Based Test (CBT) is a web application that simulates real exam-style test environments in the browser. It’s designed to make online testing, practice exams, and self-assessment simple and user-friendly.
+**Browser-native exam simulation** for students — timed MCQs, institutional UX, and one-click **Vercel** deploy. Part of the **DYNAMITE Suite** alongside [DEEP-FAKE-BOT](https://github.com/SYLESH-1125/DEEP-FAKE-BOT).
 
-Demo Live: https://cbt-c5pxwxn3v-sylesh-pavendans-projects.vercel.app/
- (update as needed)
-GitHub: https://github.com/SYLESH-1125/CBT
+[![Next.js](https://img.shields.io/badge/Next.js-App%20Router-black?style=flat-square&logo=next.js)](https://nextjs.org/)
+[![TypeScript](https://img.shields.io/badge/TypeScript-97%25-3178C6?style=flat-square&logo=typescript)](https://www.typescriptlang.org/)
+[![Live Demo](https://img.shields.io/badge/Demo-Vercel-D4AF37?style=flat-square&logo=vercel)](https://cbt-c5pxwxn3v-sylesh-pavendans-projects.vercel.app/)
 
-📌 Table of Contents
+---
 
-About
+## Architecture
 
-Features
+![CBT platform architecture](docs/architecture.svg)
 
-Tech Stack
+## Exam flow
 
-Getting Started
+![CBT user flow](docs/flow.svg)
 
-Usage
+## Sample UI
 
-Folder Structure
+![CBT exam interface mockup](docs/ui-mockup.svg)
 
-Contributing
+---
 
-License
+## About
 
-🧠 About
+CBT moves paper-based assessments to a **modern web experience** — structured navigation, multiple-choice items, and responsive layout for lab and home use.
 
-CBT is a Computer Based Test platform built using Next.js and TypeScript. It allows users to take practice tests and full-length exams through a modern web interface. The app supports a structured test experience similar to institutional assessments and is ideal for creating quiz/test apps for students and learners.
+Ideal for:
+- College internal assessments  
+- Practice GATE / aptitude drills  
+- Hackathon demo deployments  
 
-This system moves traditional paper-based tests to digital format, offering faster evaluation, easier accessibility, and automated workflows for test-taking.
+---
 
-✨ Features
+## Features
 
-✔ Web-based CBT platform
-✔ Simulates real exam test environment
-✔ Multiple choice questions support
-✔ Responsive user interface
-✔ Fast and seamless navigation
-✔ Automated test flow for learners
-✔ Easy deployment and hosting via Vercel
+| Feature | Detail |
+|---------|--------|
+| Exam shell | Full-screen CBT-style navigation |
+| MCQ engine | Single/multi select with review flags |
+| Timer | Section-aware countdown (configurable) |
+| Responsive | Desktop + tablet layouts |
+| Deploy | Vercel-ready `next.config.mjs` |
 
-(You can add more features here like timer, results dashboard, user accounts, admin panel, etc., as your repo grows.)
+---
 
-🛠 Tech Stack
-Technology	Purpose
-Next.js	Frontend framework
-TypeScript	Static typing & safer code
-React	UI components
-Vercel	Deployment & hosting
-CSS	Styling
-🚀 Getting Started
+## Tech stack
 
-Follow these steps to run the project locally:
+| Technology | Purpose |
+|------------|---------|
+| Next.js | App Router, SSR/SSG |
+| TypeScript | Type-safe components |
+| React | UI layer |
+| Tailwind CSS | Styling |
+| Vercel | Production hosting |
 
-1️⃣ Clone the repository
-git clone https://github.com/SYLESH-1125/CBT.git
-cd CBT
+---
 
-2️⃣ Install dependencies
+## Quick start
+
+```bash
+git clone https://github.com/SYLESH-1125/MENTAL-ASSITANT-WITH-DEEPFAKE.git
+cd MENTAL-ASSITANT-WITH-DEEPFAKE
 npm install
-
-
-or if using pnpm:
-
-pnpm install
-
-3️⃣ Run the development server
 npm run dev
+```
 
+Open **http://localhost:3000**
 
-Open your browser and visit:
+### Production build
 
-http://localhost:3000
+```bash
+npm run build
+npm start
+```
 
-🧪 Usage
+---
 
-After starting the application:
+## Folder structure
 
-Navigate to the main page.
+```
+app/           # Routes & layouts
+components/    # Exam UI building blocks
+hooks/         # React hooks
+lib/           # Utilities
+public/        # Static assets
+styles/        # Global CSS
+```
 
-Choose a test or quiz (if configured).
+---
 
-Begin the exam in a CBT-style interface.
+## Related project
 
-Answer questions and submit to see results.
+**DYNAMITE THERAPY** — AI talking-video generator with deepfake-style animation:  
+[github.com/SYLESH-1125/DEEP-FAKE-BOT](https://github.com/SYLESH-1125/DEEP-FAKE-BOT)
 
-(If your app includes features like test settings, timing, or results pages, describe them here.)
+---
 
-📁 Folder Structure
-├── app/                # Next.js routes
-├── components/         # Reusable UI parts
-├── hooks/              # Custom React hooks
-├── lib/                # Helper utilities
-├── public/             # Static assets
-├── styles/             # Styling files
-├── .gitignore
-├── next.config.mjs
-├── package.json
-└── tsconfig.json
+## Author
 
-🤝 Contributing
+**Sylesh Pavendan** · Team DYNAMITE · [GitHub @SYLESH-1125](https://github.com/SYLESH-1125)
 
-Thanks for your interest in contributing! Contributions are welcome.
-To contribute:
+## License
 
-Fork the repository
-
-Create your feature branch (git checkout -b feature/YourFeature)
-
-Commit your changes
-
-Push to your branch
-
-Open a Pull Request
+MIT
